@@ -77,9 +77,9 @@ done
 
 2. first intersection analysis
 
-We want to retrieve peaks that intersect with promotor regions. Therefore I used the peak file as query (-a) and the promotor regions file as db (-b). Additional options that were used: 
-* -wa: write the original entry in A for each overlap: write full peak from start to end
-* -u: write original A entry once if any overlaps found in B: write peak only once if a TTS is found in peak 
+We want to retrieve peaks that intersect with promotor regions. Therefore I used the peaks file as query (-a) and the promotor regions file as db (-b). Additional options that were used: 
+* -wa: write the original entry in A for each overlap --> write full peak from start to end
+* -u: write original A entry once if any overlaps found in B --> write peak only once if a TTS is found in peak 
 
 ```
 cat analyses/bigBed.peaks.ids.txt | while read filename tissue
@@ -91,7 +91,7 @@ done
 
 3. second intersection analysis
 
-We want to retrieve peaks outside gene bodies. Therefore I used the peak file as query (-a) and genes file as db (-b). Additional options that were used: 
+We want to retrieve peaks outside gene bodies. Therefore I used the peaks file as query (-a) and genes file as db (-b). Additional options that were used: 
 * -v: only report those entries in A that has no overlap with B: write peak if not in gene body
 
 ```
